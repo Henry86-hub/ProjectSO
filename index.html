@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DINO INVENTORY SO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div id="root"></div>
+
+  <!-- React & Babel -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Utils -->
+  <script type="text/babel" src="js/utils/localStorage.js"></script>
+  <script type="text/babel" src="js/utils/csvExport.js"></script>
+
+  <!-- Components -->
+  <script type="text/babel" src="js/components/RetroModal.js"></script>
+  <script type="text/babel" src="js/components/StatusBadge.js"></script>
+  <script type="text/babel" src="js/components/ProgressBar.js"></script>
+
+  <!-- Pages -->
+  <script type="text/babel" src="js/pages/Dashboard.js"></script>
+  <script type="text/babel" src="js/pages/MasterItemsPage.js"></script>
+  <script type="text/babel" src="js/pages/StockInputPage.js"></script>
+  <script type="text/babel" src="js/pages/StockOpnamePage.js"></script>
+  <script type="text/babel" src="js/pages/ExportPage.js"></script>
+
+  <!-- App & Main -->
+  <script type="text/babel" src="js/App.js"></script>
+  <script type="text/babel" src="js/main.js"></script>
+</body>
+</html>
